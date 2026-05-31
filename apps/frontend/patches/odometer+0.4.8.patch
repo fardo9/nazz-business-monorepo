@@ -1,0 +1,12 @@
+diff --git a/node_modules/odometer/component.json b/node_modules/odometer/component.json
+index e462a58..8b95da0 100644
+--- a/node_modules/odometer/component.json
++++ b/node_modules/odometer/component.json
+@@ -15,7 +15,6 @@
+     "javascript",
+     "client-side"
+   ],
+-  "styles": ["themes/odometer-theme-default.css"],
+   "scripts": [
+     "odometer.js"
+   ]
